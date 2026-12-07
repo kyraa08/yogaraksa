@@ -172,13 +172,13 @@ body {
 
 .tugas 5 {
   position: relative;
-  top: 27rem;
+  top: rem;
   right: 16px;
 }
 
 .pertemuan5 {
   color: aliceblue;
-  position: fixed;
+  position: 36rem;
   padding-top: 30px;
 }
 
