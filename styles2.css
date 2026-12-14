@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #0b1320;
+  color: #faebd7;
+  min-height: 100vh;
+  overflow-y: auto; /* halaman bisa di-scroll */
+  padding: 40px max(20px, calc((100% - 1000px) / 2));
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  align-content: start;
+  gap: 24px;
+}
+
+.judul-web {
+  grid-column: 1 / -1; /* judul selebar halaman */
+  text-align: center;
+  color: #ffffff;
+}
+
+/* pembungkus <section> tidak mengganggu susunan kotak */
+section {
+  display: contents;
+}
+
+/* berlaku untuk pertemuan1, pertemuan2, pertemuan3, dst. */
+div[class^="pertemuan"] {
+  background: #111b2e;
+  border: 1px solid #2a3560;
+  border-radius: 10px;
+  padding: 24px;
+}
+
+div[class^="pertemuan"] h1 {
+  font-size: 1.25rem;
+  margin-bottom: 16px;
+}
+
+div[class^="pertemuan"] a {
+  display: inline-block;
+  color: #ffffff;
+  background: #3b47a8;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+div[class^="pertemuan"] a:hover {
+  background: #5563d6;
+}
